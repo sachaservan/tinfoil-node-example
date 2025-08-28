@@ -1,0 +1,17 @@
+{
+  "name": "tinfoil-agent-example",
+  "version": "1.0.0",
+  "description": "Example project demonstrating TinfoilAgent usage",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "tinfoil": "^0.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
